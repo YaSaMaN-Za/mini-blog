@@ -7,14 +7,12 @@ export interface Author {
   email: string
   website?: string
 }
-
 export interface Post {
   readonly id: number
   userId: number
   title: string
   body: string
 }
-
 export type PostWithAuthor = Post & { author: Author }
 
 export type ApiResult<T> =
